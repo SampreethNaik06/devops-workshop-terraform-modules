@@ -1,9 +1,131 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="508cd72f-5b2e-4c70-b8df-c02368ef5a05" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/devops-workshop-terraform-modules.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ec2/main.tf" beforeDir="false" afterPath="$PROJECT_DIR$/ec2/main.tf" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ec2/variable.tf" beforeDir="false" afterPath="$PROJECT_DIR$/ec2/variable.tf" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0000000000016622" />
+      <entry key="MS500" value="1.0044069614744395" />
+      <entry key="S2" value="1.2576527685781016" />
+      <entry key="S5" value="1.5813183111908329" />
+      <entry key="S10" value="1.7630213862088882" />
+      <entry key="S30" value="2.2762993598125103" />
+      <entry key="S60" value="4.126931598671381" />
+      <entry key="M2" value="7.4423208800069665" />
+      <entry key="M5" value="11.580863006401245" />
+      <entry key="M10" value="13.578588804933858" />
+      <entry key="M15" value="14.334488673125986" />
+      <entry key="M30" value="15.14049737498065" />
+      <entry key="H1" value="15.56334149724097" />
+      <entry key="H2" value="15.779915588655243" />
+      <entry key="H4" value="15.889515407373151" />
+      <entry key="D1" value="15.981524150865509" />
+      <entry key="W1" value="15.997359076697707" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="5.4499673653364884E-80" />
+      <entry key="S2" value="1.5279124701363974E-20" />
+      <entry key="S5" value="1.184784571745164E-8" />
+      <entry key="S10" value="1.0884780988817204E-4" />
+      <entry key="S30" value="0.04774631933665178" />
+      <entry key="S60" value="0.2185093117847653" />
+      <entry key="M2" value="0.4674497960046247" />
+      <entry key="M5" value="0.7377241315898564" />
+      <entry key="M10" value="0.8589086864095952" />
+      <entry key="M15" value="0.9035759505442268" />
+      <entry key="M30" value="0.9505661210795525" />
+      <entry key="H1" value="0.9749698052142707" />
+      <entry key="H2" value="0.9874055930641018" />
+      <entry key="H4" value="0.9936828432976499" />
+      <entry key="D1" value="0.9989443585204536" />
+      <entry key="W1" value="0.9998491258024493" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="3.250958531085889E-10" />
+      <entry key="MS500" value="0.015895833751338382" />
+      <entry key="S2" value="0.5739831124786117" />
+      <entry key="S5" value="1.209697583791058" />
+      <entry key="S10" value="1.5551668222510815" />
+      <entry key="S30" value="2.240131319026732" />
+      <entry key="S60" value="4.284554829947547" />
+      <entry key="M2" value="7.864481967357587" />
+      <entry key="M5" value="12.293588688135406" />
+      <entry key="M10" value="14.423396017155184" />
+      <entry key="M15" value="15.228264450662438" />
+      <entry key="M30" value="16.08595191910529" />
+      <entry key="H1" value="16.535700297773147" />
+      <entry key="H2" value="16.766001572049227" />
+      <entry key="H4" value="16.88253488042952" />
+      <entry key="D1" value="16.98035744917841" />
+      <entry key="W1" value="16.997192324504727" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 1,
+  "fromUser": false
+}]]></component>
   <component name="ProjectId" id="3M8fG5DFxvrVKfGCsXzpm3b1Sgi" />
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;last_opened_file_path&quot;: &quot;/home/darshan/msis/devops-workshop-terraform-modules&quot;
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "git-widget-placeholder": "ec2-module",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "/home/msis/Desktop/devops-workshop-terraform-modules",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm"
   }
-}</component>
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-20b81b3600b3-intellij.indexing.shared.core-IU-263.8311.190" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="508cd72f-5b2e-4c70-b8df-c02368ef5a05" name="Changes" comment="" />
+      <created>1796368951580</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1796368951580</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="UnknownFeatures">
+    <option featureType="com.intellij.fileTypeFactory" implementationName="*.tf" />
+  </component>
 </project>
