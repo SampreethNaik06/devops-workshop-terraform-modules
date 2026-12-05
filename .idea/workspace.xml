@@ -5,11 +5,7 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="508cd72f-5b2e-4c70-b8df-c02368ef5a05" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/devops-workshop-terraform-modules.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ec2/main.tf" beforeDir="false" afterPath="$PROJECT_DIR$/ec2/main.tf" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/ec2/variable.tf" beforeDir="false" afterPath="$PROJECT_DIR$/ec2/variable.tf" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -79,10 +75,10 @@
       <entry key="W1" value="16.997192324504727" />
     </decayedShown>
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 1,
-  "fromUser": false
-}]]></component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 1,
+  &quot;fromUser&quot;: false
+}</component>
   <component name="ProjectId" id="3M8fG5DFxvrVKfGCsXzpm3b1Sgi" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
@@ -97,7 +93,7 @@
     "SHARE_PROJECT_CONFIGURATION_FILES": "true",
     "git-widget-placeholder": "ec2-module",
     "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "/home/msis/Desktop/devops-workshop-terraform-modules",
+    "last_opened_file_path": "/home/msis/Desktop/devops-workshop-infra",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.tslint": "true",
     "node.js.selected.package.eslint": "(autodetect)",
